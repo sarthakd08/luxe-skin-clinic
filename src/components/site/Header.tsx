@@ -31,9 +31,9 @@ export function Header() {
       <div className="mx-auto max-w-7xl px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 group">
           <span className="h-9 w-9 rounded-full gradient-gold flex items-center justify-center shadow-soft">
-            <span className="font-display text-lg text-primary">M</span>
+            <span className="font-display text-lg text-primary">D</span>
           </span>
-          <span className="font-display text-xl tracking-wide">Maison Derma</span>
+          <span className="font-display text-xl tracking-wide">DermHealth</span>
         </Link>
         <nav className="hidden lg:flex items-center gap-9 text-sm">
           {links.map((l) => (
@@ -48,10 +48,10 @@ export function Header() {
         </nav>
         <div className="flex items-center gap-3">
           <a
-            href="tel:+10000000000"
+            href="tel:+919910935102"
             className="hidden md:inline-flex items-center gap-2 text-sm text-foreground/80 hover:text-foreground"
           >
-            <Phone className="h-4 w-4" /> +1 (000) 000-0000
+            <Phone className="h-4 w-4" /> +91 99109 35102
           </a>
           <a
             href="#booking"

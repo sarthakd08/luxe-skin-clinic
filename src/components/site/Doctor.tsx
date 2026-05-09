@@ -9,7 +9,7 @@ export function Doctor() {
           <div className="aspect-[4/5] rounded-3xl overflow-hidden shadow-luxe relative">
             <img
               src={doctorImg}
-              alt="Dr. Amara Solène, lead dermatologist"
+              alt="Dr. Nikita Gandhi Sethi, lead dermatologist"
               loading="lazy"
               width={1024}
               height={1280}
@@ -23,26 +23,26 @@ export function Doctor() {
                 <Star key={i} className="h-4 w-4 fill-current" />
               ))}
             </div>
-            <div className="mt-1 font-display text-xl">"A true artist."</div>
-            <div className="hairline text-muted-foreground mt-1">— Vogue Beauty</div>
+            <div className="mt-1 font-display text-xl">"Truly transformative."</div>
+            <div className="hairline text-muted-foreground mt-1">— Practo · 99/100</div>
           </div>
         </div>
         <div className="lg:col-span-7">
           <div className="hairline text-gold">Meet Your Specialist</div>
           <h2 className="mt-4 font-display text-4xl md:text-5xl lg:text-6xl text-balance">
-            Dr. Amara Solène, <span className="italic">MD, FAAD</span>
+            Dr. Nikita Gandhi Sethi, <span className="italic">MD</span>
           </h2>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            With over a decade caring for skin across continents, Dr. Solène blends
-            evidence-based medicine with an artist's eye. Her philosophy is simple:
-            results that look like the very best version of you — never something else.
+            With 14+ years in dermatology, aesthetics and trichology, Dr. Nikita
+            blends evidence-based medicine with an artist's eye. Her motto: standardised,
+            ethical care for skin, hair and nail concerns — with a patient-centred approach.
           </p>
           <div className="mt-10 grid sm:grid-cols-2 gap-5">
             {[
-              { Icon: GraduationCap, t: "Education", d: "Harvard Medical School · Mayo Clinic Residency" },
-              { Icon: Award, t: "Recognition", d: "Top Doctor 2023 · Castle Connolly Honors" },
-              { Icon: Star, t: "Memberships", d: "AAD · ISD · ASLMS Fellow" },
-              { Icon: Award, t: "Featured In", d: "Vogue · Harper's Bazaar · Tatler" },
+              { Icon: GraduationCap, t: "Qualification", d: "MD Dermatology · MBBS" },
+              { Icon: Award, t: "Experience", d: "14+ years · Ex-Kalra Hospital, Delhi" },
+              { Icon: Star, t: "Memberships", d: "IADVL · ACSI · CSI" },
+              { Icon: Award, t: "Patient Rating", d: "Practo 99/100 · 578+ reviews" },
             ].map(({ Icon, t, d }) => (
               <div key={t} className="rounded-2xl border border-border bg-card p-5 hover:border-gold/50 transition">
                 <Icon className="h-5 w-5 text-gold" />

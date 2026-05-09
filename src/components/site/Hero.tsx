@@ -13,17 +13,17 @@ export function Hero() {
         <div className="lg:col-span-7 animate-fade-up">
           <div className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-card/60 backdrop-blur px-4 py-1.5 text-xs hairline">
             <Sparkles className="h-3.5 w-3.5 text-gold" />
-            Board Certified · Award Winning Care
+            MD Dermatologist · Kirti Nagar, New Delhi
           </div>
           <h1 className="mt-7 font-display text-5xl md:text-6xl lg:text-7xl leading-[1.02] text-balance">
-            Advanced Dermatology
+            Skin & Hair Care,
             <br />
-            <span className="italic gold-text">& Aesthetic Care</span>
+            <span className="italic gold-text">redefined.</span>
           </h1>
           <p className="mt-7 max-w-xl text-base md:text-lg text-muted-foreground leading-relaxed">
-            A sanctuary where medical precision meets quiet luxury. Personalized treatments
-            for radiant skin, confident hair and timeless beauty — designed by leading
-            specialists.
+            DermHealth is a sanctuary of advanced dermatology in the heart of Delhi —
+            led by <span className="text-foreground">Dr. Nikita Gandhi Sethi (MD)</span>,
+            with 14+ years of experience in medical, surgical and aesthetic skin care.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <a
@@ -40,7 +40,7 @@ export function Hero() {
               Free Consultation
             </a>
             <a
-              href="https://wa.me/10000000000"
+              href="https://wa.me/919910935102"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full px-7 py-4 text-sm tracking-wide text-foreground/80 hover:text-foreground transition"
@@ -51,9 +51,9 @@ export function Hero() {
 
           <div className="mt-14 grid grid-cols-3 gap-6 max-w-lg">
             {[
-              { n: "10+", l: "Years Experience" },
-              { n: "50K+", l: "Happy Patients" },
-              { n: "120+", l: "Treatments" },
+              { n: "14+", l: "Years Experience" },
+              { n: "20K+", l: "Happy Patients" },
+              { n: "50+", l: "Treatments" },
             ].map((s) => (
               <div key={s.l} className="border-l border-gold/40 pl-4">
                 <div className="font-display text-3xl md:text-4xl">{s.n}</div>
@@ -84,7 +84,7 @@ export function Hero() {
           </div>
           <div className="absolute -right-4 top-10 rounded-2xl gradient-gold text-gold-foreground shadow-luxe px-5 py-4 animate-float hidden md:block" style={{ animationDelay: "1s" }}>
             <div className="hairline">Certified</div>
-            <div className="font-display text-lg">AAD · ISD</div>
+            <div className="font-display text-lg">MD · IADVL</div>
           </div>
         </div>
       </div>
