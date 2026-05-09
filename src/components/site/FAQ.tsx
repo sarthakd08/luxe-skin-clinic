@@ -2,11 +2,11 @@ import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
 const faqs = [
-  { q: "How do I know which treatment is right for me?", a: "Every journey begins with an in-depth consultation. Dr. Solène will assess your skin or scalp, listen to your goals and design a personalized protocol — there is no one-size-fits-all." },
-  { q: "Are your treatments safe for all skin tones?", a: "Yes. Our lasers and protocols are carefully selected and tuned for the full Fitzpatrick spectrum. Patient safety and pigment integrity are our highest priorities." },
-  { q: "What can I expect at my first visit?", a: "A calm, unhurried welcome, a comprehensive skin analysis using advanced imaging, a transparent discussion of options, and a personalized plan — with absolutely no pressure to proceed." },
-  { q: "Do you offer online consultations?", a: "Absolutely. Virtual consultations are available worldwide via secure video, ideal for follow-ups, second opinions or skincare guidance." },
-  { q: "What is your cancellation policy?", a: "We ask for 24 hours' notice on cancellations and rescheduling. Same-day changes may incur a fee to honor our specialists' time." },
+  { q: "Where is DermHealth located?", a: "We are at B-12, Tagore Market, Kirti Nagar, New Delhi - 110015 — easily accessible from the Kirti Nagar metro station and well connected across West Delhi." },
+  { q: "How do I know which treatment is right for me?", a: "Every journey begins with an in-depth consultation with Dr. Nikita. We assess your skin, hair or scalp, listen to your goals, and design a personalised protocol — there is no one-size-fits-all." },
+  { q: "Are your treatments safe for Indian skin tones?", a: "Yes. Our lasers and protocols are specifically tuned for Indian and South-Asian skin across the full Fitzpatrick spectrum. Pigment safety is our highest priority." },
+  { q: "Do you offer online consultations?", a: "Yes — secure video consultations are available for follow-ups, second opinions and skincare guidance, anywhere in India and beyond." },
+  { q: "How do I book an appointment?", a: "Use the booking form below, WhatsApp us at +91 99109 35102, or call +91 11-4007 3142. We typically respond within the hour during clinic hours." },
 ];
 
 export function FAQ() {

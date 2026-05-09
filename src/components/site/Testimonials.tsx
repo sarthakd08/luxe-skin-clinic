@@ -1,9 +1,9 @@
 import { Star, Quote } from "lucide-react";
 
 const reviews = [
-  { name: "Isabelle R.", role: "Hydrafacial · Anti-aging", text: "The most considered, calming clinic I've experienced. My skin has never looked better — and I feel completely myself.", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" },
-  { name: "Daniel K.", role: "PRP Hair Therapy", text: "Within four months I had visible regrowth. The team is meticulous and the space feels like a five-star retreat.", img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" },
-  { name: "Priya S.", role: "Acne & Pigmentation", text: "Dr. Solène listened, then designed a protocol that actually worked. My confidence is back. Worth every minute.", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80" },
+  { name: "Ananya R.", role: "Hydrafacial · Pigmentation", text: "Hands down the most thoughtful skin clinic in West Delhi. Dr. Nikita is patient, honest and incredibly skilled.", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" },
+  { name: "Rohan K.", role: "PRP Hair Therapy", text: "Visible regrowth within four months. The protocol was tailored, calm and completely transparent on costs.", img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&q=80" },
+  { name: "Priya S.", role: "Acne & Scars", text: "Dr. Nikita actually listens. My acne cleared and my confidence is back. Worth every visit to Kirti Nagar.", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80" },
 ];
 
 export function Testimonials() {

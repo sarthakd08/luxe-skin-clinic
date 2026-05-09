@@ -12,22 +12,22 @@ export function Booking() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-5 rounded-3xl overflow-hidden relative min-h-[420px]">
-            <img src={clinicImg} alt="Maison Derma clinic interior" loading="lazy" width={1280} height={896} className="absolute inset-0 h-full w-full object-cover" />
+            <img src={clinicImg} alt="DermHealth Skin & Hair Clinic interior, Kirti Nagar Delhi" loading="lazy" width={1280} height={896} className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-br from-primary/70 via-primary/40 to-transparent" />
             <div className="relative p-8 lg:p-10 h-full flex flex-col justify-end text-primary-foreground">
               <div className="hairline text-gold">Visit the studio</div>
               <h3 className="mt-3 font-display text-3xl md:text-4xl">Step into the calm.</h3>
               <div className="mt-8 space-y-3 text-sm">
-                <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-gold" /> 12 Rue de la Lumière, Suite 4, NYC</div>
-                <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-gold" /> +1 (000) 000-0000</div>
-                <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-gold" /> care@maisonderma.com</div>
-                <div className="flex items-center gap-3"><Clock className="h-4 w-4 text-gold" /> Mon–Sat · 9:00 – 19:00</div>
+                <div className="flex items-start gap-3"><MapPin className="h-4 w-4 text-gold mt-0.5 shrink-0" /><span>B-12, Tagore Market, Kirti Nagar,<br />New Delhi - 110015</span></div>
+                <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-gold" /><span>+91 99109 35102 · +91 11-4007 3142</span></div>
+                <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-gold" /><span>info@dermhealthclinic.in</span></div>
+                <div className="flex items-center gap-3"><Clock className="h-4 w-4 text-gold" /><span>Mon–Sat · 10:00 – 19:00</span></div>
               </div>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href="https://wa.me/10000000000" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#25D366] text-white px-5 py-2.5 text-sm hover:opacity-90 transition">
+                <a href="https://wa.me/919910935102" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#25D366] text-white px-5 py-2.5 text-sm hover:opacity-90 transition">
                   <MessageCircle className="h-4 w-4" /> WhatsApp
                 </a>
-                <a href="tel:+10000000000" className="inline-flex items-center gap-2 rounded-full bg-card text-foreground px-5 py-2.5 text-sm hover:opacity-90 transition">
+                <a href="tel:+919910935102" className="inline-flex items-center gap-2 rounded-full bg-card text-foreground px-5 py-2.5 text-sm hover:opacity-90 transition">
                   <Phone className="h-4 w-4" /> Call Us
                 </a>
               </div>
